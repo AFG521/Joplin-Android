@@ -1,4 +1,4 @@
 <resources>
-    <string name="app_name">Joplin</string>
-    <string name="default_notification_channel_id">net.cozic.joplin.notification</string>
+    <string name="app_name">CourseQuest</string>
+    <string name="default_notification_channel_id">com.coursequest.learning.notification</string>
 </resources>

@@ -1,6 +1,6 @@
 {
-  "name": "Joplin",
-  "displayName": "Joplin",
+  "name": "CourseQuest",
+  "displayName": "CourseQuest",
   "plugins": [
     "@react-native-community/datetimepicker",
     "expo-audio"

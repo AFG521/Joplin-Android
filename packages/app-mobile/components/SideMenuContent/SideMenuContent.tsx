@@ -446,6 +446,24 @@ const SideMenuContentComponent = (props: Props) => {
 		),
 	);
 
+	items.push(
+		<SideMenuItem
+			key='learning-entry'
+			text='学习'
+			touchableProps={{
+				onPress: () => {
+					props.dispatch({ type: 'SIDE_MENU_CLOSE' });
+					props.dispatch({ type: 'NAV_GO', routeName: 'Learning' });
+				},
+			}}
+			depth={0}
+			selected={false}
+			icon={<SidebarIcon icon='ionicon school-outline' style={styles_.sidebarIcon} />}
+			themeId={props.themeId}
+			toggleState={ToggleState.Hidden}
+		/>,
+	);
+
 	items.push(makeDivider('divider_all'));
 
 	const folderTree = useMemo(() => {

@@ -113,6 +113,7 @@ import SsoLoginScreen from './components/screens/SsoLoginScreen';
 import SamlShared from '@joplin/lib/components/shared/SamlShared';
 import NoteRevisionViewer from './components/screens/NoteRevisionViewer';
 import DocumentScanner from './components/screens/DocumentScanner/DocumentScanner';
+import LearningScreen from './components/screens/Learning/LearningScreen';
 import buildStartupTasks from './utils/buildStartupTasks';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import appReducer from './utils/appReducer';
@@ -793,6 +794,7 @@ class AppComponent extends React.Component<AppComponentProps, AppComponentState>
 			NoteResources: { screen: ResourceScreen },
 			Config: { screen: ConfigScreen },
 			DocumentScanner: { screen: DocumentScanner },
+			Learning: { screen: LearningScreen },
 		};
 
 

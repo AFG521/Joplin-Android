@@ -10,7 +10,7 @@ const getPackageInfo = (): PackageInfo => {
 
 		// Android, iOS, and Web have independent versions -- fetch this
 		// information at runtime:
-		name: 'Joplin Mobile',
+		name: 'CourseQuest',
 		version,
 		build: {
 			appId: ReactNativeVersionInfo.bundleIdentifier,

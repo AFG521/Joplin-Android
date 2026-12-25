@@ -3,7 +3,7 @@ import { AppState } from './types';
 
 export const DEFAULT_ROUTE = {
 	type: 'NAV_GO',
-	routeName: 'Notes',
+	routeName: 'Learning',
 	smartFilterId: 'c3176726992c11e9ac940492261af972',
 };
 

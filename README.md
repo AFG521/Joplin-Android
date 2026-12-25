@@ -1,3 +1,13 @@
+> **CourseQuest fork notice / 分支说明**
+>
+> This repository is a fork of [Joplin](https://github.com/laurent22/joplin) (AGPL-3.0-or-later) used by **CourseQuest（课证链）**, a classroom evidence-chain learning assistant. It is **not** an official Joplin release and is not affiliated with or endorsed by the Joplin project. Upstream license, copyright notices and acknowledgements are retained.
+>
+> 本仓库基于 Joplin 上游（AGPL-3.0-or-later）定制，增加 CourseQuest（课证链）课堂学习模块，不是 Joplin 官方发布。学习模块位于 [`packages/app-mobile/learning/`](packages/app-mobile/learning/)；接口契约、构建步骤与开源合规说明见 [`packages/app-mobile/learning/README.md`](packages/app-mobile/learning/README.md)。
+>
+> The upstream README follows below.
+
+---
+
 <!-- DONATELINKS -->
 [![Donate using PayPal](https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/badges/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?hosted_button_id=WQCERTSSLCC7U) [![Sponsor on GitHub](https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/badges/GitHub-Badge.svg)](https://github.com/sponsors/laurent22/) [![Become a patron](https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/badges/Patreon-Badge.svg)](https://www.patreon.com/joplin) [![Donate using IBAN](https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/badges/Donate-IBAN.svg)](https://joplinapp.org/donate/#donations)
 <!-- DONATELINKS -->
